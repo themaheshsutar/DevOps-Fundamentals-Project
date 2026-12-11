@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Fundamentals Mini Project</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 20px;
+      color: #e2e8f0;
+      background:
+        radial-gradient(circle at 15% 20%, #163b70 0%, transparent 35%),
+        radial-gradient(circle at 85% 80%, #123c58 0%, transparent 35%),
+        #080f1e;
+      overflow-x: hidden;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 850px;
+      padding: 55px 50px;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 24px;
+      background: rgba(15, 27, 48, 0.88);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+      animation: fadeUp 0.8s ease-out;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 10%;
+      width: 80%;
+      height: 3px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        #38bdf8,
+        #6366f1,
+        transparent
+      );
+      border-radius: 50%;
+    }
+
+    .top-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 15px;
+      border-radius: 30px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: #7dd3fc;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 10px #22c55e;
+    }
+
+    h1 {
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      color: #f8fafc;
+      margin-bottom: 38px;
+    }
+
+    h1::after {
+      content: "";
+      display: block;
+      width: 75px;
+      height: 4px;
+      margin-top: 22px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #38bdf8, #6366f1);
+    }
+
+    .details {
+      display: grid;
+      gap: 16px;
+    }
+
+    .details p {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding: 19px 22px;
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 12px;
+      background: rgba(30, 41, 59, 0.55);
+      font-size: 15px;
+      line-height: 1.6;
+      color: #cbd5e1;
+      transition: all 0.3s ease;
+    }
+
+    .details p:hover {
+      transform: translateX(5px);
+      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(30, 58, 90, 0.55);
+    }
+
+    .details strong {
+      color: #7dd3fc;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .banner {
+      margin-top: 32px;
+      padding: 21px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border-radius: 12px;
+      background: linear-gradient(110deg, #0369a1, #2563eb, #4f46e5);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      box-shadow: 0 10px 30px rgba(37, 99, 235, 0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .banner:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
+    }
+
+    .banner-icon {
+      font-size: 21px;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 35px 22px;
+        border-radius: 18px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+
+      .details p {
+        padding: 16px;
+      }
+
+      .banner {
+        font-size: 13px;
+        padding: 18px 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+
+    <div class="top-label">
+      <span class="status-dot"></span>
+      DevOps Fundamentals
+    </div>
+
+    <h1>Cloud-Based Linux Server Deployment with GitHub Version Control and Automation</h1>
+
+    <div class="details">
+      <p>
+        <strong>Student Name:</strong>
+        Mahesh Vishwas Sutar
+      </p>
+
+      <p>
+        <strong>Project Title:</strong>
+        Cloud-Based Linux Server Deployment with GitHub Version Control and Automation
+      </p>
+
+      <p>
+        <strong>Batch Code:</strong>
+        A531
+      </p>
+
+      <p>
+        <strong>Current Date:</strong>
+        <span id="current-time"></span>
+      </p>
+    </div>
+
+    <div class="banner">
+      <span class="banner-icon">☁</span>
+      Hosted on AWS Ubuntu Server
+    </div>
+
+  </div>
+
+  <script>
+    function updateTime() {
+      const now = new Date();
+
+      document.getElementById("current-time").textContent =
+        now.toLocaleString("en-IN", {
+          dateStyle: "medium",
+          timeStyle: "medium",
+          timeZone: "Asia/Kolkata"
+        });
+    }
+
+    updateTime();
+    setInterval(updateTime, 1000);
+  </script>
+</body>
+</html>
+
