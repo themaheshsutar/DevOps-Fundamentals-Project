@@ -1,0 +1,67 @@
+==========================================
+     LINUX SYSTEM LOG MONITORING REPORT   
+     Generated on: Sat Dec 12 10:33:29 IST 2026
+==========================================
+
+1. FAILED LOGIN ATTEMPTS
+------------------------------------------
+Dec 11 15:12:19 ip-10-0-0-248 sshd-session[1072]: Received disconnect from 103.115.155.224 port 64777:11: disconnected by user
+Dec 11 15:12:19 ip-10-0-0-248 sshd-session[1072]: Disconnected from user ubuntu 103.115.155.224 port 64777
+Dec 11 15:30:24 ip-10-0-0-248 sshd-session[9534]: Received disconnect from 103.115.155.224 port 59076:11: disconnected by user
+Dec 11 15:30:24 ip-10-0-0-248 sshd-session[9534]: Disconnected from user ubuntu 103.115.155.224 port 59076
+Dec 12 00:38:45 ip-10-0-0-248 sshd-session[1169]: Received disconnect from 103.115.155.224 port 58233:11: disconnected by user
+Dec 12 00:38:45 ip-10-0-0-248 sshd-session[1169]: Disconnected from user ubuntu 103.115.155.224 port 58233
+Dec 12 10:22:49 ip-10-0-0-248 sshd-session[2295]: AuthorizedKeysCommand /usr/share/ec2-instance-connect/eic_run_authorized_keys ubuntu SHA256:nLx+HBA/n9FXZos5e2CW3xS5h1KHDLUsPaMkYSSkwVk failed, status 255
+
+2. SSH LOGIN ACTIVITY (SUCCESSFUL LOGINS)
+------------------------------------------
+Dec 11 12:36:50 ip-10-0-0-248 sshd-session[1119]: Accepted publickey for ubuntu from 103.115.155.224 port 64125 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+Dec 11 13:42:18 ip-10-0-0-248 sshd-session[965]: Accepted publickey for ubuntu from 103.115.155.224 port 50217 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+Dec 11 14:54:38 ip-10-0-0-248 sshd-session[951]: Accepted publickey for ubuntu from 103.115.155.224 port 64777 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+Dec 11 15:13:05 ip-10-0-0-248 sshd-session[1144]: Accepted publickey for ubuntu from 103.115.155.224 port 51542 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+Dec 11 15:29:49 ip-10-0-0-248 sshd-session[9475]: Accepted publickey for ubuntu from 103.115.155.224 port 59076 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+Dec 11 15:47:57 ip-10-0-0-248 sshd-session[9598]: Accepted publickey for ubuntu from 103.115.155.224 port 59259 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+Dec 12 00:18:53 ip-10-0-0-248 sshd-session[1048]: Accepted publickey for ubuntu from 103.115.155.224 port 58233 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+Dec 12 09:42:29 ip-10-0-0-248 sshd-session[1120]: Accepted publickey for ubuntu from 13.239.158.4 port 8474 ssh2: ED25519 SHA256:kcnpG9Esfgqt3F9g3FXdXbQ4XZuTWXiWu3odqjVq5NM
+Dec 12 10:23:30 ip-10-0-0-248 sshd-session[2456]: Accepted publickey for ubuntu from 103.115.155.224 port 57892 ssh2: RSA SHA256:zHe0oCndY9LMoZVlhsCZvyOdHfp3eX2NvIVc0sD7adU
+
+3. SYSTEM ERRORS
+------------------------------------------
+Dec 11 12:29:10 ubuntu kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 11 12:40:57 ip-10-0-0-248 sshd-session[1119]: error: mm_reap: child terminated by signal 15
+-- Boot 2e646c44238d4a32a4931fd8966653fc --
+Dec 11 13:40:31 ip-10-0-0-248 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 11 13:50:11 ip-10-0-0-248 sshd-session[965]: error: mm_reap: child terminated by signal 15
+-- Boot dcb3826545af4925886b45bc94cf68b8 --
+Dec 11 14:50:23 ip-10-0-0-248 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 11 16:08:43 ip-10-0-0-248 sshd-session[9816]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 11 17:32:20 ip-10-0-0-248 sshd-session[10037]: error: kex_exchange_identification: read: Connection reset by peer
+-- Boot 8d7b48c6c6754c089b3fd18d1462e0df --
+Dec 12 00:17:59 ip-10-0-0-248 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+-- Boot 4919944a37564b6d99e489e14a8fda14 --
+Dec 12 09:34:36 ip-10-0-0-248 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 12 10:14:19 ip-10-0-0-248 adduser[1999]: Only root may add a user or group to the system.
+
+4. WARNING MESSAGES
+------------------------------------------
+Dec 12 00:29:36 ip-10-0-0-248 irqbalance[598]: Cannot change IRQ 26 affinity: Permission denied
+Dec 12 00:29:36 ip-10-0-0-248 irqbalance[598]: IRQ 26 affinity is now unmanaged
+Dec 12 00:39:06 ip-10-0-0-248 systemd-networkd[538]: Could not set hostname: Transaction for systemd-hostnamed.service/start is destructive (systemd-resolved-varlink.socket has 'stop' job queued, but 'start' is included in transaction).
+Dec 12 00:39:07 ip-10-0-0-248 systemd-udevd[196]: Failed to remove file descriptor "config-serialization" from the store, ignoring: Connection refused
+-- Boot 4919944a37564b6d99e489e14a8fda14 --
+Dec 12 09:34:35 ip-10-0-0-248 kernel: MDS CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html for more details.
+Dec 12 09:34:35 ip-10-0-0-248 kernel: MMIO Stale Data CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html for more details.
+Dec 12 09:34:35 ip-10-0-0-248 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Dec 12 09:34:35 ip-10-0-0-248 kernel: i8042: Warning: Keylock active
+Dec 12 09:34:36 ip-10-0-0-248 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 12 09:34:36 ip-10-0-0-248 kernel: ena 0000:00:05.0: LLQ is not supported Fallback to host mode policy.
+Dec 12 09:34:37 ip-10-0-0-248 (udev-worker)[346]: ens5: Could not set WakeOnLan to off, ignoring: Operation not supported
+Dec 12 09:34:37 ip-10-0-0-248 kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+Dec 12 09:34:38 ip-10-0-0-248 (acpid)[583]: acpid.service: Referenced but unset environment variable evaluates to an empty string: OPTIONS
+Dec 12 09:34:38 ip-10-0-0-248 (cron)[588]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 12 09:34:39 ip-10-0-0-248 (irqbalance)[599]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 12 09:34:40 ip-10-0-0-248 kernel: nvme nvme0: using unchecked data buffer
+Dec 12 09:42:30 ip-10-0-0-248 kernel: kauditd_printk_skb: 178 callbacks suppressed
+Dec 12 10:12:40 ip-10-0-0-248 irqbalance[599]: Cannot change IRQ 26 affinity: Permission denied
+Dec 12 10:12:40 ip-10-0-0-248 irqbalance[599]: IRQ 26 affinity is now unmanaged
+Dec 12 10:14:19 ip-10-0-0-248 adduser[1999]: Only root may add a user or group to the system.
